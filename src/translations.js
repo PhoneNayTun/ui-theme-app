@@ -1,0 +1,26 @@
+export const translations = {
+  en: {
+    title: "Welcome",
+    previewTitle: "Preference Preview",
+    themeLabel: "Theme",
+    langLabel: "Language",
+    currentTheme: "Current Theme",
+    currentLang: "Current Language",
+    sampleMessage: "This is your preference preview.",
+    resetBtn: "Reset to Defaults",
+    light: "Light",
+    dark: "Dark",
+  },
+  th: {
+    title: "ยินดีต้อนรับ",
+    previewTitle: "ตัวอย่างการตั้งค่า",
+    themeLabel: "ธีม",
+    langLabel: "ภาษา",
+    currentTheme: "ธีมปัจจุบัน",
+    currentLang: "ภาษาปัจจุบัน",
+    sampleMessage: "นี่คือหน้าตัวอย่างการตั้งค่าของคุณ",
+    resetBtn: "รีเซ็ตเป็นค่าเริ่มต้น",
+    light: "สว่าง",
+    dark: "มืด",
+  },
+};
